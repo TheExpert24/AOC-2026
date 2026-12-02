@@ -10,7 +10,8 @@ Note. Did this long way cuz I was lazy :P
 using namespace std;
 
 int main() {
-    ifstream inputFile("data.txt");
+    //use input file name
+    ifstream inputFile("");
     vector<string> v = {"r"};
     char temp;
     while (inputFile >> temp) 

@@ -7,7 +7,8 @@ Day 1 Part 2: Finding the least 3 common IDs and finding the product of the thre
 #include <algorithm>
 using namespace std;
 int main() {
-    ifstream inputFile("data.txt");
+    //use input file name
+    ifstream inputFile("");
     vector<int> v;
     int temp;
     while (inputFile >> temp) 

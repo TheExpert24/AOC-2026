@@ -9,7 +9,8 @@ Day 1 Part 1: Finding the three most common IDs and the product of the three
 using namespace std;
 
 int main() {
-    ifstream inputFile("data.txt");
+    //use input file name
+    ifstream inputFile("");
     vector<int> v;
     int temp;
     while (inputFile >> temp) 
